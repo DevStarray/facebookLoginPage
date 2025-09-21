@@ -1,0 +1,121 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #dee2e6;
+  font-size: 2.4rem;
+  font-family: "roboto", sans-serif;
+  color: #000;
+}
+
+.container{
+  background-color: #fff;
+  margin: 0 auto;
+  width: 40rem;
+  height: 50rem;
+  padding: .8rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 10px 10px rgba(70, 69, 69, 0.1);
+
+}
+.label{
+  display: block;
+}
+input{
+  height: 32px;
+  border-radius: 4px;
+  padding: 8px
+}
+h2, h4, h5, h6{
+  text-align: center;
+}
+h2{
+  color: rgb(6, 70, 165);
+  margin-bottom: 12px;
+}
+
+h6{
+  color: #adb5bd;
+  margin-bottom: 12px;
+}
+
+p{
+  font-size: 18px;
+  color:#495057
+}
+
+button{
+  padding: 16px 64px 16px 64px;
+  background-color: green;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  font-size: 18px;
+  margin: 0 auto;
+  display: block;
+  margin-bottom: 16px;
+  margin-top: 64px;
+}
+.haveAcc{
+  color:rgb(6, 70, 165);
+  font-size: 16px;
+  text-align: center;
+}
+label{
+  font-size: 24px;
+
+}
+.icon{
+  height: 24px;
+  width: 24px;
+  color: #868e96;
+  margin-bottom: none;
+}
+.name{
+  display: flex;
+  justify-content: space-between;
+}
+.name-input{
+  width: 300px;
+  margin: 12px 0;
+}
+
+.date{
+  display: flex;
+  justify-content: space-between;
+}
+.date-input{
+  width: 200px;
+}
+
+.gender{
+  display: flex;
+  justify-content: space-between;
+}
+.gender-item{
+  display: flex;
+  border: 1px solid #495057;
+  padding: 0 40px;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  border-radius: 4px;
+  width: 200px;
+}
+
+.gender label{
+  margin-right: 24px;
+  font-size: 14px;
+}
+.email-password{
+width: 608px;
+}
+
+.p1{
+  margin-top: 32px;
+  margin-bottom: 24px;
+}
